@@ -1,52 +1,56 @@
 
-<h1 align="center">👩‍💻 Vaddella Sai Harshitha</h1>
+<div align="center">
 
-<h3 align="center">
-  Python Developer | Data Analytics Enthusiast
-</h3>
+# 👩‍💻 Vaddella Sai Harshitha
 
-<p align="center">
-  A passionate Computer Science graduate interested in
-  Python Development, Web Development and Data Analytics.
-  Welcome to my personal portfolio repository!
+### Python Developer | Django Developer | Data Analytics Enthusiast
+
+<p>
+  Computer Science Graduate passionate about Python Development,
+  Web Applications, SQL, Power BI and Data Analytics.
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-Developer-blue?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-Web%20Development-green?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-Database-orange?style=for-the-badge&logo=mysql&logoColor=white"/>
+<p>
+  <a href="https://github.com/Harshitha-Vaddella">
+    <img src="https://img.shields.io/badge/GitHub-Harshitha--Vaddella-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/vaddella-sai-harshitha">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+  <a href="mailto:vaddellaharshitha05@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
 </p>
+
+</div>
 
 ---
 
 ## 🌐 Portfolio Preview
 
-Welcome to my personal portfolio website!
+Welcome to my personal portfolio! This website showcases my technical skills, educational background, projects, internship experience and certifications.
 
-This website is designed to showcase my technical skills,
-academic background, projects, internship experience
-and certifications in a simple and professional way.
+<!-- Add your actual portfolio screenshot inside the screenshots folder -->
+<div align="center">
+  <img width="944" height="432" alt="portfolio" src="https://github.com/user-attachments/assets/3959a974-9103-49ae-be77-9c633cb0e9f7" />
 
-### 📸 Website Screenshot
-
-<img width="944" height="432" alt="portfolio" src="https://github.com/user-attachments/assets/3bc2c43c-c11d-4bd2-b513-dd1ef5179651" />
-
-
+</div>
 
 ---
 
 ## 👩‍💻 About Me
 
-I am a Computer Science and Engineering graduate with
-knowledge of Python, SQL, NumPy, Pandas, Data Analysis
-and Web Development.
+I am a Computer Science and Engineering graduate with hands-on experience in Python, Django, SQL, Power BI and Data Analysis.
 
-I enjoy learning new technologies, building practical
-projects and solving real-world problems through code.
+I have developed projects involving web application development, database management, Object-Oriented Programming and business analytics.
 
-Currently seeking opportunities in Python Development
-and Data Analytics where I can apply my skills and
-continue growing as a developer.
+I am actively seeking entry-level opportunities in:
+
+- Python Development
+- Django Development
+- Data Analytics
+
+I enjoy learning new technologies, solving problems and building practical applications.
 
 ---
 
@@ -54,91 +58,132 @@ continue growing as a developer.
 
 | Category | Technologies |
 |---|---|
-| Programming | Python, SQL |
-| Data Analytics | Excel, Power BI, Power Query, DAX |
-| Python Libraries | NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn |
+| Programming & Query Languages | Python, SQL |
 | Web Technologies | HTML, CSS, JavaScript, React |
+| Framework | Django |
+| Data Analysis & Visualization | Microsoft Excel, Power BI, Power Query, DAX |
+| Python Libraries | Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn |
 | Databases | MySQL, MongoDB, SQLite |
-| Tools | Git, GitHub, VS Code, Google Colab |
+| Tools & Platforms | Git, GitHub, VS Code, Google Colab |
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 1. Student Management System using Django
-- Developed a web-based application to manage student records.
-- Implemented CRUD operations using Django ORM.
-- Integrated SQLite database.
-- Followed Django MVT architecture.
 
-**Technologies:** Python, Django, HTML, CSS, SQLite
+A web-based application developed to manage student records.
 
-### 2. Railway Ticket Booking System
-- Developed a console-based railway reservation application.
-- Implemented registration, login and ticket booking.
-- Generated unique PNR numbers.
-- Implemented seat availability validation and exception handling.
+**Key Features:**
+- Student record management.
+- CRUD operations.
+- SQLite database integration using Django ORM.
+- Django MVT architecture.
+- URL routing, form handling and reusable templates.
 
-**Technologies:** Python, OOP, Exception Handling
+**Technologies:** Python | Django | HTML | CSS | SQLite
 
-### 3. E-Commerce Product Web Scraping
-- Extracted product names and prices from e-commerce websites.
-- Used Requests and BeautifulSoup for web scraping.
-- Processed extracted information using Pandas.
+🔗 [View Source Code](https://github.com/Harshitha-Vaddella/django-student-management-system)
 
-**Technologies:** Python, Requests, BeautifulSoup, Pandas
+---
+
+### 2. Personal Portfolio Website using Django
+
+A personal portfolio website developed to showcase my professional profile and technical achievements.
+
+**Key Features:**
+- Professional profile and About section.
+- Technical skills and education details.
+- Featured projects and internship experience.
+- Certifications and contact information.
+- Responsive user interface.
+
+**Technologies:** Python | Django | HTML | CSS | SQLite
+
+🔗 [View Source Code](https://github.com/Harshitha-Vaddella/django-portfolio-website)
+
+---
+
+### 3. Railway Ticket Booking System using Python
+
+A console-based railway reservation application developed using Object-Oriented Programming concepts.
+
+**Key Features:**
+- User registration and login.
+- Train details and ticket booking.
+- Seat availability validation.
+- Unique PNR number generation.
+- Multiple passenger bookings.
+- Exception handling.
+
+**Technologies:** Python | OOP | Exception Handling | Random Module
+
+🔗 [View Source Code](https://github.com/Harshitha-Vaddella/Railway_Ticket_Reservation)
 
 ---
 
 ## 🎓 Education
 
-- **B.Tech – Computer Science and Engineering**
-  SRK Institute of Technology, Vijayawada
-  2022 – 2026 | CGPA: 8.0/10
-
-- **Intermediate – MPC**
-  Sri Viveka Junior College
-  2020 – 2022 | CGPA: 8.6/10
-
-- **SSC**
-  BR Oxford Olympiad School
-  2019 – 2020 | GPA: 10/10
+| Qualification | Institution | Year | Score |
+|---|---|---|---|
+| B.Tech – Computer Science and Engineering | SRK Institute of Technology | 2022–2026 | 8.0/10 |
+| Intermediate – MPC | Sri Viveka Junior College | 2020–2022 | 8.6/10 |
+| SSC – Class X | BR Oxford Olympiad School | 2019–2020 | 10/10 |
 
 ---
 
 ## 💼 Internship Experience
 
-- **SmartBridge – Full Stack Development**
-  Worked on a full-stack e-commerce application using MERN stack.
+### SmartBridge – Full Stack Development
 
-- **Plasmid – Web Development**
-  Developed responsive frontend web applications.
+- Worked on developing a full-stack e-commerce application using the MERN stack.
+- Implemented user authentication and product catalog features.
+- Worked on product recommendations, secure payment integration and order tracking.
 
----
+### Plasmid – Web Development
 
-## 🏆 Certifications
-
-- SmartBridge – Full Stack Development (2025)
-- Deloitte – Technology Job Simulation (2025)
-- TCS iON – Career Edge Young Professional (2025)
+- Developed responsive frontend web applications.
+- Applied web development concepts to build user-friendly interfaces.
+- Received appreciation for dedication and performance during the internship.
 
 ---
 
-## 📬 Connect With Me
+## 📜 Certifications
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/vaddella-sai-harshitha">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
+- **SmartBridge** – Full Stack Development (2025)
+- **Deloitte** – Technology Job Simulation (2025)
+- **TCS iON** – Career Edge: Young Professional (2025)
+
+---
+
+## 📫 Connect With Me
+
+<p>
   <a href="mailto:vaddellaharshitha05@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
+    📧 Email: vaddellaharshitha05@gmail.com
+  </a>
+</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/vaddella-sai-harshitha">
+    💼 LinkedIn Profile
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/Harshitha-Vaddella">
+    💻 GitHub Profile
   </a>
 </p>
 
 ---
 
-<p align="center">
-  ⭐ Thank you for visiting my portfolio repository!
-  <br/>
-  <b>Keep Learning | Keep Building | Keep Growing 🚀</b>
-</p>
+<div align="center">
+
+### ⭐ Thank you for visiting my portfolio!
+
+*Always learning. Always building. Always improving.*
+
+© 2026 Vaddella Sai Harshitha
+
+</div>
