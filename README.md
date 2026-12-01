@@ -29,7 +29,7 @@ and certifications in a simple and professional way.
 
 ### 📸 Website Screenshot
 
-<img width="941" height="447" alt="portfolio-home" src="https://github.com/user-attachments/assets/74eefb81-3d29-42ba-913a-ecfa21df2b61" />
+<img width="944" height="432" alt="portfolio" src="https://github.com/user-attachments/assets/376d9805-9188-4ca5-b406-d4302ba8d764" />
 
 
 ---
