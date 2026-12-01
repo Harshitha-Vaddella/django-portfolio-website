@@ -29,7 +29,8 @@ and certifications in a simple and professional way.
 
 ### 📸 Website Screenshot
 
-<img width="944" height="432" alt="portfolio" src="https://github.com/user-attachments/assets/376d9805-9188-4ca5-b406-d4302ba8d764" />
+<img width="944" height="432" alt="portfolio" src="https://github.com/user-attachments/assets/3bc2c43c-c11d-4bd2-b513-dd1ef5179651" />
+
 
 
 ---
